@@ -12,4 +12,6 @@ jobs:
         with:
           node-version: 24
       - run: yarn --frozen-lockfile
+      - run: yarn prettier --check .
+      - run: yarn lint
       - run: yarn test
