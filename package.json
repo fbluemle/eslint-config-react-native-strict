@@ -5,6 +5,9 @@
   "files": [
     "index.js"
   ],
+  "scripts": {
+    "test": "node --test"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fbluemle/eslint-config-react-native-strict.git"
