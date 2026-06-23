@@ -1,6 +1,6 @@
 {
   "name": "eslint-config-react-native-strict",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "React Native's ESLint config with every warning promoted to an error",
   "main": "index.js",
   "files": [
