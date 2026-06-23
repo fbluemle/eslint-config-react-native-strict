@@ -30,7 +30,7 @@ Native upgrades automatically; there is no hand-maintained rule list.
 
 ## Usage
 
-In `.eslintrc.js`:
+### Legacy config (`.eslintrc.js`)
 
 ```js
 module.exports = {
@@ -42,6 +42,24 @@ module.exports = {
     'no-bitwise': 'off', // bitwise ops are intentional
   },
 };
+```
+
+### Flat config (`eslint.config.js`, ESLint 9+)
+
+Requires `@react-native/eslint-config` >=0.84.
+
+```js
+const reactNativeStrict = require('eslint-config-react-native-strict/flat');
+
+module.exports = [
+  ...reactNativeStrict,
+  {
+    rules: {
+      'react-native/no-inline-styles': 'off',
+      'no-bitwise': 'off',
+    },
+  },
+];
 ```
 
 ## How it works
