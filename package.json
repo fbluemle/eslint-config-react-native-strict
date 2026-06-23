@@ -1,9 +1,11 @@
 {
   "name": "eslint-config-react-native-strict",
   "version": "0.1.0",
+  "description": "React Native's ESLint config with every warning promoted to an error",
   "main": "index.js",
   "files": [
-    "index.js"
+    "index.js",
+    "lib/"
   ],
   "scripts": {
     "lint": "eslint .",
@@ -13,6 +15,13 @@
     "type": "git",
     "url": "git+https://github.com/fbluemle/eslint-config-react-native-strict.git"
   },
+  "keywords": [
+    "eslint",
+    "eslint-config",
+    "eslintconfig",
+    "react-native",
+    "strict"
+  ],
   "author": "Frieder Bluemle <frieder.bluemle@gmail.com> (https://www.fbluemle.org/)",
   "license": "MIT",
   "bugs": {
@@ -20,7 +29,13 @@
   },
   "homepage": "https://github.com/fbluemle/eslint-config-react-native-strict#readme",
   "devDependencies": {
+    "@react-native/eslint-config": "^0.86.0",
     "eslint": "^8.19.0",
-    "prettier": "2.8.8"
+    "prettier": "2.8.8",
+    "typescript": "^5.8.3"
+  },
+  "peerDependencies": {
+    "@react-native/eslint-config": ">=0.72.0",
+    "eslint": ">=8"
   }
 }
